@@ -1,0 +1,27 @@
+itm327:
+  target: qc
+  outputs:
+    dev:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: TRAINING_ROLE
+      database: SNOWBEARAIR_DB
+      schema: RAW
+      warehouse: ANIMAL_TASK_WH
+    qc:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: TRAINING_ROLE
+      database: SNOWBEARAIR_DB
+      schema: STAGING
+      warehouse: ANIMAL_TASK_WH
+    prod:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: TRAINING_ROLE
+      database: SNOWBEARAIR_DB
+      schema: MODELED
+      warehouse: ANIMAL_TASK_WH
